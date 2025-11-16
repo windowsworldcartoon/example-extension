@@ -1,0 +1,19 @@
+{
+  "id": "example-extension",
+  "name": "Example Extension",
+  "version": "1.0.0",
+  "description": "A simple example extension for CodeInspector",
+  "main": "index.js",
+  "author": "CodeInspector",
+  "repo": "https://github.com/windowsworldcartoon/example-extension",
+  "commands": [
+    {
+      "id": "example.hello",
+      "title": "Say Hello"
+    },
+    {
+      "id": "example.info",
+      "title": "Show Info"
+    }
+  ]
+}
